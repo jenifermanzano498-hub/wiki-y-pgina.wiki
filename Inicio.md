@@ -5,6 +5,6 @@ Los **Funko Pop** son figuras coleccionables con un estilo único y cabezas gran
 En esta Wiki encontrarás:  
 
 - Información sobre las [Colecciones](Colecciones)  
-- Consejos en la [Guía de Compra](Guía-de-Compra)  
+- Consejos en la [Guia](Guia)  
 
 ¡Explora y comienza tu colección!  
